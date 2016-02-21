@@ -1,4 +1,0 @@
-Footer afs
-
-
-For foot
