@@ -1,14 +1,13 @@
-[**Home**](https://github.com/Yulna/Zork-Tribute/wiki)
+* [**Home**](https://github.com/Yulna/Zork-Tribute/wiki)
 
-[**Game Concept**](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept)
+* [**Game Concept**](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept)
 
-[Backround](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept#background)
+* [Backround](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept#background)
 
-[Map](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept#map)
+    * [Map](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept#map)
 
-[Items/NPC](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept#itemsnpc)
+    * [Items/NPC](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept#itemsnpc)
 
-[Special feature](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept#special-feature)
+    * [Special feature](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept#special-feature)
 
-[Win/Lose](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept#winlose)
-
+    * [Win/Lose](https://github.com/Yulna/Zork-Tribute/wiki/Game-concept#winlose)
