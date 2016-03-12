@@ -29,7 +29,7 @@
 ***
 
 ###Map
-[![https://gyazo.com/635ae6cd09d22c02c83d86f53e7ddb9d](https://i.gyazo.com/635ae6cd09d22c02c83d86f53e7ddb9d.png)](https://gyazo.com/635ae6cd09d22c02c83d86f53e7ddb9d)
+![Map: https://github.com/Yulna/Zork-Tribute/blob/master/Wiki%20stuff/Zork0_02.jpg](https://github.com/Yulna/Zork-Tribute/blob/master/Wiki%20stuff/Zork0_02.jpg)
 
 ***
 
