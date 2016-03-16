@@ -29,7 +29,7 @@
 ***
 
 ###Map
-![Map: https://github.com/Yulna/Zork-Tribute/blob/master/Wiki%20stuff/Zork0_02.jpg](https://github.com/Yulna/Zork-Tribute/blob/master/Wiki%20stuff/Zork0_02.jpg)
+![Map: https://github.com/Yulna/Zork-Tribute/blob/master/Wiki%20stuff/Zork0_03.jpg](https://github.com/Yulna/Zork-Tribute/blob/master/Wiki%20stuff/Zork0_03.jpg)
 
 ***
 
